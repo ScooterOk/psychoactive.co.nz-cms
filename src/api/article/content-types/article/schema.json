@@ -15,10 +15,6 @@
     "title": {
       "type": "string"
     },
-    "description": {
-      "type": "text",
-      "maxLength": 80
-    },
     "slug": {
       "type": "uid",
       "targetField": "title"
@@ -27,7 +23,20 @@
       "type": "media",
       "multiple": false,
       "required": false,
-      "allowedTypes": ["images", "files", "videos"]
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "preview": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
     },
     "author": {
       "type": "relation",
@@ -41,9 +50,20 @@
       "target": "api::category.category",
       "inversedBy": "articles"
     },
-    "blocks": {
+    "timeToRead": {
+      "type": "integer",
+      "required": true
+    },
+    "article": {
       "type": "dynamiczone",
-      "components": ["shared.media", "shared.quote", "shared.rich-text", "shared.slider"]
+      "components": [
+        "shared.rich-text",
+        "shared.quote",
+        "shared.media",
+        "shared.media-grid",
+        "shared.cta"
+      ],
+      "required": true
     }
   }
 }

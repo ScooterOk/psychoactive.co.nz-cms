@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_media_grids",
+  "info": {
+    "displayName": "Media grid"
+  },
+  "options": {},
+  "attributes": {
+    "mediaGrid": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -3,8 +3,6 @@ const path = require("path");
 module.exports = ({ env }) => {
   const client = env("DATABASE_CLIENT", "sqlite");
 
-  console.log("client", client);
-
   const connections = {
     mysql: {
       connection: {
